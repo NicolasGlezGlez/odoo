@@ -11,13 +11,14 @@ services:
     environment:
       DOODBA_ENVIRONMENT: "${DOODBA_ENVIRONMENT-test}"
       LIST_DB: "false"
+      ODOO_BUS_PUBLIC_SAMESITE_WS: 1
       # To install demo data export DOODBA_WITHOUT_DEMO=false
       WITHOUT_DEMO: "${DOODBA_WITHOUT_DEMO-all}"
       SMTP_PORT: "1025"
       SMTP_SERVER: smtplocal
       # Just in case you use queue_job
       ODOO_QUEUE_JOB_CHANNELS: "root:1"
-      PGHOST: myproject-odoo-15-0-test-db
+      PGHOST: myproject-odoo-16-0-test-db
     restart: unless-stopped
     depends_on:
       - db
@@ -37,13 +38,13 @@ services:
       file: common.yaml
       service: db
     environment:
-      DB_HOST: myproject-odoo-15-0-test-db
+      DB_HOST: myproject-odoo-16-0-test-db
     env_file:
       - .docker/db-creation.env
     networks:
       default:
         aliases:
-          - "myproject-odoo-15-0-test-db"
+          - "myproject-odoo-16-0-test-db"
     restart: unless-stopped
 
   smtp:
