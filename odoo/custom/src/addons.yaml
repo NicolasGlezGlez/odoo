@@ -1,0 +1,3 @@
+openupgrade:
+  - openupgrade_framework
+  - openupgrade_scripts
