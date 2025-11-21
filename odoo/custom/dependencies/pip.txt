@@ -1,0 +1,12 @@
+git+https://github.com/OCA/openupgradelib.git@master
+unicodecsv
+unidecode
+jingtrang
+cryptography==36.0.2
+pycountry
+xmlsig
+xmltodict
+odoo_test_helper
+pycryptodome
+schwifty==2024.4.0
+deepdiff<8

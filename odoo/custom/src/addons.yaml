@@ -1,0 +1,85 @@
+openupgrade:
+  - openupgrade_framework
+  - openupgrade_scripts
+oca/account-analytic:
+  - "*"
+oca/account-invoicing:
+  - "*"
+oca/account-closing:
+  - "*"
+oca/account-payment:
+  - "*"
+oca/account-reconcile:
+  - "*"
+oca/account-financial-reporting:
+  - "*"
+oca/account-financial-tools:
+  - "*"
+oca/account-fiscal-rule:
+  - "*"
+oca/account-invoice-reporting:
+  - "*"
+oca/bank-payment:
+  - "*"
+oca/bank-statement-import:
+  - "*"
+oca/commission:
+  - "*"
+oca/community-data-files:
+  - "*"
+oca/contract:
+  - "*"
+oca/credit-control:
+  - "*"
+oca/dms:
+  - "*"
+oca/e-commerce:
+  - "*"
+oca/hr-expense:
+  - "*"
+oca/l10n-spain:
+  - "*"
+oca/mis-builder:
+  - "*"
+oca/multi-company:
+  - "*"
+oca/partner-contact:
+  - "*"
+oca/product-attribute:
+  - "*"
+oca/product-configurator:
+  - "*"
+oca/product-variant:
+  - "*"
+oca/project:
+  - "*"
+oca/reporting-engine:
+  - "*"
+oca/sale-workflow:
+  - "*"
+oca/server-tools:
+  - "*"
+oca/server-ux:
+  - "*"
+oca/social:
+  - "*"
+oca/stock-logistics-warehouse:
+  - "*"
+oca/timesheet:
+  - "*"
+oca/web:
+  - "*"
+oca/website:
+  - "*"
+oca/helpdesk:
+  - "*"
+oca/queue:
+  - "*"
+
+odoo-sa/design-themes:
+  - "*"
+
+odoomates/odooapps:
+  - "*"
+muk/web:
+  - "*"
